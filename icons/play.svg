@@ -1,0 +1,5 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Temporary play glyph drawn to pair with the Figma pause icon (4360:81585). Replace when the team supplies the final icon.
+     The triangle's centroid sits at x≈10.2 so it reads as optically centred in the button. -->
+<path d="M8 6.13C8 5.74 8.43 5.5 8.76 5.71L14.4 9.58C14.7 9.78 14.7 10.22 14.4 10.42L8.76 14.29C8.43 14.5 8 14.26 8 13.87V6.13Z" fill="white"/>
+</svg>
